@@ -1,2 +1,2 @@
 192.168.1.205 ansible_user=ccosta ansible_python_interpreter=/usr/bin/python3.14 ansible_become_exe=sudo.ws
-192.168.1.126 ansible_user=ccosta ansible_python_interpreter=/usr/bin/python3.14 ansible_become_exe=sudo.ws
+192.168.1.126 ansible_user=ccosta ansible_python_interpreter=/usr/bin/python3.15
